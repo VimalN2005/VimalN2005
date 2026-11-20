@@ -1,5 +1,5 @@
- <h1 align="center">Hi , I'm Vimal Sahani</h1>
-<h3 align="center">SDE | Backend & Full-Stack Developer | AI/ML & GenAI Engineer</h3>
+<h1 align="center">Hi, I'm Vimal Sahani 👋</h1>
+<h3 align="center">Backend Infrastructure & Distributed Systems Engineer | AI Systems & Open Source</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=VimalN2005&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
@@ -7,60 +7,68 @@
 </p>
 
 <p align="center">
-🎓 B.Tech IT, IIIT Bhopal (2023–2027) &nbsp;|&nbsp; 🧠 Building production-grade RAG/LLM systems &amp; scalable backends &nbsp;|&nbsp; 💻 Django · FastAPI · React · LangChain
+  🎓 <b>B.Tech IT, IIIT Bhopal (2023–2027)</b> &nbsp;|&nbsp; 
+  ⚡ <b>Creator of <a href="https://github.com/VimalN2005/retrylab">RetryLab</a></b> &nbsp;|&nbsp; 
+  🛠️ <b>Upstream Contributor to Celery, Django, vLLM & Hugging Face</b>
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+## 🧪 Flagship System: [RetryLab](https://github.com/VimalN2005/retrylab) (v1.0.0 GA)
+> **Deterministic third-party API failure simulation & chaos engineering toolkit for Python, Go, and TypeScript.**
 
-**Languages**
+<p align="left">
+  <a href="https://github.com/VimalN2005/retrylab/releases"><img src="https://img.shields.io/badge/release-v1.0.0-purple.svg" alt="Release" /></a>
+  <a href="https://github.com/VimalN2005/retrylab"><img src="https://img.shields.io/badge/tests-337%20passed-brightgreen.svg" alt="Tests" /></a>
+  <a href="https://github.com/VimalN2005/retrylab"><img src="https://img.shields.io/badge/architecture-zero--daemon%20in--process-blue.svg" alt="Architecture" /></a>
+  <a href="https://github.com/VimalN2005/retrylab"><img src="https://img.shields.io/badge/SDKs-Python%20%7C%20Go%20%7C%20TypeScript-orange.svg" alt="SDKs" /></a>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend & Full-Stack**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**AI / ML / GenAI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-
-**Databases, DevOps & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+* **Zero-Daemon In-Process Interception:** Intercepts HTTP at transport level (`httpx.BaseTransport`, `requests.BaseAdapter`, Go `http.RoundTripper`, TS Fetch/Axios) with sub-microsecond overhead (~540ns in Go, ~42µs in Python) — up to 100x faster than WireMock/Toxiproxy.
+* **Cryptographic Idempotency Auditing:** Uses canonical SHA-256 payload hashing to prevent double-charges and mutation drift during retry storms.
+* **Chaos Matrix & Disruption Engine:** Simulates 429 rate limits with dynamic `Retry-After`, TCP RST socket drops, and LLM SSE streaming truncations.
+* **Developer Tooling:** Built-in Rich TUI dashboard, Pytest declarative fixtures (`@pytest.mark.retrylab`), and local Chaos Studio web playground.
 
 ---
 
-### 🌟 Top Projects
+## 🚀 Upstream Open-Source Contributions
 
-| # | Project | Stack | Highlight |
-|---|---|---|---|
-| 1 | 🧠 **RAG Document Assistant** | FastAPI, FAISS, LangChain, Groq LLaMA3 | Session-based RAG pipeline, deployed on Render + Vercel |
-| 2 | 📖 **AI Storyteller Machine** | LangChain, Groq, Streamlit | Generates stories with TTS narration & AI-generated images |
-| 3 | 💬 **Financial Data Chatbot** | Flask, Pandas, SEC EDGAR API | Conversational chatbot for analyzing 10-K filings (Microsoft, Tesla, Apple) with Excel/pandas data loading |
-| 4 | 🛒 **Intelligent E-commerce Platform** | Django, FAISS, Groq, Node.js | Semantic product search + AI chatbot + real-time stock updates |
-| 5 | 😃 **Face Emotion Recognition** | TensorFlow, CNN | Real-time 4-block CNN on FER-2013, 82% accuracy |
-| 6 | 📄 **AI Resume Analyzer** | Django, spaCy, TF-IDF | ATS-style resume scoring & keyword matching engine |
-| 7 | 🏠 **House Price Prediction** | XGBoost, Random Forest | Ensemble regression model, 88% R² accuracy |
-| 8 | 💊 **MediMind** | FastAPI, Groq | AI health assistant chatbot, built for DevNetwork hackathon |
-| 9 | ✅ **Node.js Task Manager** | Node.js, Express, Jest, Supertest | REST API with full test coverage, hiring assignment project |
+Core focus on distributed task queues, LLM inference runtimes, and framework internals:
 
-<p align="center"><i>⭐️ Open to SDE, Backend, Full-Stack, and AI/ML/GenAI opportunities — let's connect!</i></p>
+| Project | Ecosystem | Impact & Delivered PRs | Status |
+| :--- | :--- | :--- | :---: |
+| **[Celery](https://github.com/celery/celery)** | Distributed Task Queue | Resolved task hierarchy state propagation and worker execution race conditions. | Merged / Upstream |
+| **[Django](https://github.com/django/django)** | Web Framework | Optimized model migration serializer internals to prevent circular dependency deadlocks. | Merged / Upstream |
+| **[vLLM](https://github.com/vllm-project/vllm)** | High-Throughput LLM Serving | Enhanced tool-call extractions and structured decoding flow for high-throughput serving pipelines. | Active / Upstream |
+| **[Hugging Face](https://github.com/huggingface/transformers)** | Transformers & ML Tooling | Patched tokenizer cache invalidation and serialization edge cases across model hubs. | Merged / Upstream |
+| **[Meshery](https://github.com/meshery/meshery)** | Cloud Native Service Mesh | Handled distributed workflow states, bugfixes, and CI/CD validation pipelines. | Merged / Upstream |
+
+---
+
+## 🏗️ Core Distributed & AI Systems Projects
+
+| Project | Key Architecture & Tech Stack | Core Impact & Benchmarks |
+| :--- | :--- | :--- |
+| **[RetryLab](https://github.com/VimalN2005/retrylab)**<br/>*Chaos Engineering & API Testing* | Python, Go, TypeScript, HTTPX, Requests, Typer, Pytest | **337+ tests passed**, zero-daemon in-process interception, sub-microsecond latency, SHA-256 idempotency auditor. |
+| **[ScaleFeed (socialFeed)](https://github.com/VimalN2005/socialFeed)**<br/>*Distributed High-Throughput Feed* | Django REST, FastAPI, PostgreSQL, Redis 7, Celery, WebSockets | **1,321x DB speedup** (142ms $\to$ 0.11ms) with Keyset Pagination, Hybrid Fan-out (Redis ZSET for normal, Min-Heap merge for viral accounts). |
+| **[DevPilot](https://github.com/VimalN2005/DevPilot)**<br/>*Codebase Intelligence & PR Review Platform* | FastAPI, Tree-sitter AST, pgvector/Qdrant, LangChain, vLLM | Automated AST-level code chunking, semantic PR review checks, **38% token reduction** via syntax pruning. |
+| **[EdgeFlow](https://github.com/VimalN2005/EdgeFlow)**<br/>*High-Concurrency Reverse Proxy* | FastAPI, Redis, Docker, Circuit-Breaker | Sliding-window distributed rate limiter, SHA-256 response caching, and failover circuit breakers. |
+| **[AadhaarVoice](https://github.com/VimalN2005/AadhaarVoice)**<br/>*Biometric Voice Authentication* | PyTorch, Audio Processing, Anti-Spoofing CNNs | Secure voice verification and deepfake anti-spoofing pipeline inspired by national ID scale. |
+
+---
+
+## 🛠️ Technical Competencies
+
+* **Backend & Distributed Systems:** Python (Asyncio), FastAPI, Django / DRF, Go, Redis (Lua Scripting, ZSETs, Pub/Sub), Celery, WebSockets, Keyset Cursor Pagination, Circuit Breakers, Hybrid Fan-out.
+* **Chaos Engineering & Resilience:** Fault Injection, In-Process Transports, Retry Backoff with Jitter, Idempotency Auditing, TCP Chaos, Rate Limiting (Token Bucket / Sliding Window).
+* **AI & LLM Infrastructure:** vLLM, LangChain, Hugging Face Transformers, RAG Architectures, Vector Databases (pgvector, Qdrant), Tree-sitter AST Parsing.
+* **Databases & DevOps:** PostgreSQL 16 (Composite Indexes, EXPLAIN ANALYZE), Redis 7, Docker, Docker Compose, Linux/Bash, NGINX, GitHub Actions CI/CD.
+
+---
+
+<p align="center">
+  📫 <i>Actively seeking Software Engineering (Backend / Infrastructure / AI Systems) Internship Opportunities.</i><br/>
+  <b><a href="https://vimalsahani.me">Portfolio</a></b> &nbsp;•&nbsp; 
+  <b><a href="https://linkedin.com/in/vimalsahani">LinkedIn</a></b> &nbsp;•&nbsp; 
+  <b><a href="mailto:vimaln2005@gmail.com">Email</a></b>
+</p>
