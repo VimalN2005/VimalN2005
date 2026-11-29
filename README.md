@@ -72,6 +72,6 @@ Direct contributions merged into industry-standard open-source distributed syste
 <p align="center">
   📫 <i>Actively seeking Software Engineering (Backend / Infrastructure / AI Systems) Internship Opportunities.</i><br/>
   <b><a href="https://vimalsahani.me">Portfolio</a></b> &nbsp;•&nbsp; 
-  <b><a href="https://linkedin.com/in/vimalsahani">LinkedIn</a></b> &nbsp;•&nbsp; 
-  <b><a href="mailto:vimaln2005@gmail.com">Email</a></b>
+  <b><a href="https://linkedin.com/in/Vimal-sahani">LinkedIn</a></b> &nbsp;•&nbsp; 
+  <b><a href="mailto:vimalsahani2005@gmail.com">Email</a></b>
 </p>
