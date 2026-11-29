@@ -9,7 +9,7 @@
 <p align="center">
   🎓 <b>B.Tech IT, IIIT Bhopal (2023–2027)</b> &nbsp;|&nbsp; 
   ⚡ <b>Creator of <a href="https://github.com/VimalN2005/retrylab">RetryLab</a></b> &nbsp;|&nbsp; 
-  🛠️ <b>Upstream Contributor to Celery, Django, vLLM & Hugging Face</b>
+  🛠️ <b>Upstream Contributor to Celery, Django, OpenTelemetry & TensorFlow</b>
 </p>
 
 ---
@@ -31,17 +31,20 @@
 
 ---
 
-## 🚀 Upstream Open-Source Contributions
+## 🚀 Upstream Open-Source Contributions (Merged Pull Requests)
 
-Core focus on distributed task queues, LLM inference runtimes, and framework internals:
+Direct contributions merged into industry-standard open-source distributed systems, observability frameworks, and core runtimes:
 
-| Project | Ecosystem | Impact & Delivered PRs | Status |
+| Project | Ecosystem | Merged Pull Requests & Technical Impact | Status |
 | :--- | :--- | :--- | :---: |
-| **[Celery](https://github.com/celery/celery)** | Distributed Task Queue | Resolved task hierarchy state propagation and worker execution race conditions. | Merged / Upstream |
-| **[Django](https://github.com/django/django)** | Web Framework | Optimized model migration serializer internals to prevent circular dependency deadlocks. | Merged / Upstream |
-| **[vLLM](https://github.com/vllm-project/vllm)** | High-Throughput LLM Serving | Enhanced tool-call extractions and structured decoding flow for high-throughput serving pipelines. | Active / Upstream |
-| **[Hugging Face](https://github.com/huggingface/transformers)** | Transformers & ML Tooling | Patched tokenizer cache invalidation and serialization edge cases across model hubs. | Merged / Upstream |
-| **[Meshery](https://github.com/meshery/meshery)** | Cloud Native Service Mesh | Handled distributed workflow states, bugfixes, and CI/CD validation pipelines. | Merged / Upstream |
+| **[Celery](https://github.com/celery/celery)** | Distributed Task Queue | • [**#10605**](https://github.com/celery/celery/pull/10605): Store stamping metadata with extended results (`celery.backends.database`).<br/>• [**#10606**](https://github.com/celery/celery/pull/10606): Store task children hierarchy state with database backend.<br/>• [**#8014**](https://github.com/celery/celery/pull/8014): Multi-server URL sanitization and password leak prevention in bugreports. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[Django](https://github.com/django/django)** | Web Framework | • [**#21875**](https://github.com/django/django/pull/21875): Contributed `django.utils.module_loading.qualname` helper to core utility engine (Fixed #36523). | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[OpenTelemetry](https://github.com/open-telemetry/opentelemetry-python-genai)** | CNCF Observability | • [**#869**](https://github.com/open-telemetry/opentelemetry-python-genai/pull/869): Preserve instrumentor singleton state on re-instantiation across OpenAI, LlamaIndex, and OpenAI-Agents.<br/>• [**#853**](https://github.com/open-telemetry/opentelemetry-python-genai/pull/853): Preserve method snapshots on instrumentor re-instantiation.<br/>• [**#915**](https://github.com/open-telemetry/opentelemetry-python-genai/pull/915): Require `langchain-core` instead of `langchain` in instrumentation dependencies.<br/>• [**#1020**](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1020): Deduplicate AGENTS.md rules into modular nested specifications. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[Google TensorFlow](https://github.com/tensorflow/tensorflow)** | Core ML Framework | • [**#127639**](https://github.com/tensorflow/tensorflow/pull/127639): Float64 numerical stability regression test harness for `tf.math.log_sigmoid` second derivatives. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[Hugging Face](https://github.com/huggingface/transformers)** | Transformers & ML Tooling | • [**#48489**](https://github.com/huggingface/transformers/pull/48489): SigLIP2 Flash Attention implementation examples and validation.<br/>• [**#48197**](https://github.com/huggingface/transformers/pull/48197): VibeVoice neural speech synthesis documentation pipeline fixes. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[Microsoft PyRIT](https://github.com/microsoft/PyRIT)** | AI Red Teaming | • [**#2547**](https://github.com/microsoft/PyRIT/pull/2547): Engineered Garak divergence scenario for automated AI safety evaluation & jailbreak suites. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[LangChain AI](https://github.com/langchain-ai/open-swe)** | Autonomous Agents | • [**#2416**](https://github.com/langchain-ai/open-swe/pull/2416): Prompt-section configuration schema mapping for autonomous software engineering benchmarks. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
+| **[Meshery](https://github.com/meshery/meshery)** | Cloud Native Service Mesh | • [**#22609**](https://github.com/meshery/meshery/pull/22609): Isolated ExportModel temp working directories preventing concurrency race conditions in Go.<br/>• [**#22898**](https://github.com/meshery/meshery/pull/22898): Guarded against nil patternData in pattern updates with rich validation error events. | <img src="https://img.shields.io/badge/Merged-8957e5?style=flat&logo=git&logoColor=white" alt="Merged" /> |
 
 ---
 
