@@ -9,7 +9,7 @@
 <p align="center">
   🎓 <b>B.Tech IT, IIIT Bhopal (2023–2027)</b> &nbsp;|&nbsp; 
   ⚡ <b>Creator of <a href="https://github.com/VimalN2005/retrylab">RetryLab</a></b> &nbsp;|&nbsp; 
-  🛠️ <b>Upstream Contributor to Celery, Django, OpenTelemetry & TensorFlow</b><br/>
+  🛠️ <b>Upstream Contributor to Celery, Django, OpenTelemetry, Meshery &amp; TensorFlow</b><br/>
   🌐 <b><a href="https://vimalsahani.me">Portfolio</a></b> &nbsp;•&nbsp;
   <b><a href="https://linkedin.com/in/vimal-sahani">LinkedIn</a></b> &nbsp;•&nbsp;
   <b><a href="mailto:vimalsahani2005@gmail.com">vimalsahani2005@gmail.com</a></b>
