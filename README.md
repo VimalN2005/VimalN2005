@@ -18,7 +18,7 @@
 ---
 
 ## 🧪 Flagship System: [RetryLab](https://github.com/VimalN2005/retrylab) (v1.0.0 GA)
-> **Deterministic third-party API failure simulation & chaos engineering toolkit for Python, Go, and TypeScript.**
+**Deterministic third-party API failure simulation & chaos engineering toolkit for Python, Go, and TypeScript.**
 
 <p align="left">
   <a href="https://github.com/VimalN2005/retrylab/releases"><img src="https://img.shields.io/badge/release-v1.0.0-purple.svg" alt="Release" /></a>
