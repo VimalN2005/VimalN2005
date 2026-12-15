@@ -53,7 +53,7 @@ Direct contributions merged into industry-standard open-source distributed syste
 | Project | Key Architecture & Tech Stack | Core Impact & Benchmarks |
 | :--- | :--- | :--- |
 | **[RetryLab](https://github.com/VimalN2005/retrylab)**<br/>*Chaos Engineering & API Testing* | Python, Go, TypeScript, HTTPX, Requests, Typer, Pytest | **337+ tests passed**, zero-daemon in-process interception, sub-microsecond latency, SHA-256 idempotency auditor. |
-| **[ScaleFeed (socialFeed)](https://github.com/VimalN2005/socialFeed)**<br/>*Distributed High-Throughput Feed* | Django REST, FastAPI, PostgreSQL, Redis 7, Celery, WebSockets | **1,321x DB speedup** (142ms $\to$ 0.11ms) with Keyset Pagination, Hybrid Fan-out (Redis ZSET for normal, Min-Heap merge for viral accounts). |
+| **[ScaleFeed (socialFeed)](https://github.com/VimalN2005/socialFeed)**<br/>*Distributed High-Throughput Feed* | Django REST, FastAPI, PostgreSQL, Redis 7, Celery, WebSockets | **1,321x DB speedup** (142ms &rarr; 0.11ms) with Keyset Pagination, Hybrid Fan-out (Redis ZSET for normal, Min-Heap merge for viral accounts). |
 | **[DevPilot](https://github.com/VimalN2005/DevPilot)**<br/>*Codebase Intelligence & PR Review Platform* | FastAPI, Tree-sitter AST, pgvector/Qdrant, LangChain, vLLM | Automated AST-level code chunking, semantic PR review checks, **38% token reduction** via syntax pruning. |
 | **[EdgeFlow](https://github.com/VimalN2005/EdgeFlow)**<br/>*High-Concurrency Reverse Proxy* | FastAPI, Redis, Docker, Circuit-Breaker | Sliding-window distributed rate limiter, SHA-256 response caching, and failover circuit breakers. |
 | **[AadhaarVoice](https://github.com/VimalN2005/AadhaarVoice)**<br/>*Biometric Voice Authentication* | PyTorch, Audio Processing, Anti-Spoofing CNNs | Secure voice verification and deepfake anti-spoofing pipeline inspired by national ID scale. |
@@ -72,6 +72,6 @@ Direct contributions merged into industry-standard open-source distributed syste
 <p align="center">
   📫 <i>Actively seeking Software Engineering (Backend / Infrastructure / AI Systems) Internship Opportunities.</i><br/>
   <b><a href="https://vimalsahani.me">Portfolio</a></b> &nbsp;•&nbsp; 
-  <b><a href="https://linkedin.com/in/vimalsahani">LinkedIn</a></b> &nbsp;•&nbsp; 
-  <b><a href="mailto:vimaln2005@gmail.com">Email</a></b>
+  <b><a href="https://linkedin.com/in/vimal-sahani">LinkedIn</a></b> &nbsp;•&nbsp; 
+  <b><a href="mailto:vimalsahani2005@gmail.com">Email</a></b>
 </p>
