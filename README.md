@@ -12,7 +12,8 @@
   🛠️ <b>Upstream Contributor to Celery, Django, OpenTelemetry, Meshery &amp; TensorFlow</b><br/>
   🌐 <b><a href="https://vimalsahani.me">Portfolio</a></b> &nbsp;•&nbsp;
   <b><a href="https://linkedin.com/in/vimal-sahani">LinkedIn</a></b> &nbsp;•&nbsp;
-  <b><a href="mailto:vimalsahani2005@gmail.com">vimalsahani2005@gmail.com</a></b>
+  <b><a href="mailto:vimalsahani2005@gmail.com">vimalsahani2005@gmail.com</a></b><br/>
+  📌 <i>14+ Merged OSS PRs across 8 Orgs &bull; 337+ Tests in RetryLab &bull; 1,321&times; Postgres Speedup in ScaleFeed &bull; 38% Token Drop in DevPilot</i>
 </p>
 
 ---
