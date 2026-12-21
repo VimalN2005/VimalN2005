@@ -33,10 +33,6 @@
 * **Chaos Matrix & Disruption Engine:** Simulates 429 rate limits with dynamic `Retry-After`, TCP RST socket drops, and LLM SSE streaming truncations.
 * **Developer Tooling:** Built-in Rich TUI dashboard, Pytest declarative fixtures (`@pytest.mark.retrylab`), and local Chaos Studio web playground.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VimalN2005/retrylab/main/assets/demo.gif" alt="RetryLab Terminal Demo" width="760" />
-</p>
-
 ---
 
 ## 🚀 Upstream Open-Source Contributions (Merged Pull Requests)
